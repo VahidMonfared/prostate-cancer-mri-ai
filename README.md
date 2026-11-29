@@ -36,4 +36,4 @@ Requests for the institutional T2-weighted images are subject to institutional a
 
 ## License
 
-No license has been assigned yet. Third-party models and datasets keep their own licenses and access conditions.
+The code is released under the MIT License (see `LICENSE` in the repository root). The license covers the code only. It does not cover the institutional images or any third-party dataset or model, which keep their own access conditions.
