@@ -1,0 +1,13 @@
+{
+  "zero_shot_external": {
+    "prostate158_labels_used_for_training_or_tuning": false,
+    "predictions_saved_before_labels": true,
+    "historically_exploratory_due_to_prior_project_inspection": true
+  },
+  "secondary_target_domain_cv": {
+    "enabled": true,
+    "labels_used_within_training_folds": true,
+    "is_external_validation": false,
+    "may_not_replace_zero_shot_external_result": true
+  }
+}

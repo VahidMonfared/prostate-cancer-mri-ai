@@ -1,0 +1,6 @@
+,PDF ResNet18 (likely confounded),Ours honest @high-sens
+AUC,0.905,0.8361111111111111
+Acc,0.909,0.8115942028985508
+Sensitivity,0.952,0.9111111111111111
+Specificity,0.833,0.625
+F1,0.93,0.8631578947368421

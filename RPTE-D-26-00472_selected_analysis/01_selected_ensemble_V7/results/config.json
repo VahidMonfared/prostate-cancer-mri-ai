@@ -1,0 +1,55 @@
+{
+  "quick_smoke_test": false,
+  "seed": 20260809,
+  "model_name": "V7 cross-fitted ConvNeXt/Swin/DINOv2/texture ensemble",
+  "deep_backbones": [
+    [
+      "ConvNeXt-Tiny-MixStyle",
+      "convnext_tiny"
+    ],
+    [
+      "Swin-S",
+      "swin_s"
+    ]
+  ],
+  "image_size": 224,
+  "cached_volume_slices": 20,
+  "bag_slices": 12,
+  "target_spacing_xyz": [
+    0.5,
+    0.5,
+    3.0
+  ],
+  "picai_endpoint": "any_pc_case_ISUP_ge_1",
+  "picai_val_fraction": 0.15,
+  "picai_min_cases": 200,
+  "picai_max_cases": 0,
+  "ssl_warmup_epochs": 2,
+  "ssl_batch_size": 24,
+  "picai_epochs": 10,
+  "picai_patience": 3,
+  "picai_batch_size": 2,
+  "picai_lr_encoder": 3e-05,
+  "picai_lr_head": 0.0002,
+  "weight_decay": 0.0001,
+  "outer_folds": 5,
+  "institutional_epochs": 8,
+  "institutional_batch_size": 16,
+  "institutional_samples_per_epoch": 256,
+  "institutional_lr_encoder": 8e-06,
+  "institutional_lr_head": 8e-05,
+  "group_top_fraction": 0.25,
+  "eval_scales": [
+    0.76,
+    0.88,
+    1.0
+  ],
+  "tta_flip": true,
+  "stack_grid_step": 0.1,
+  "bootstrap_replicates": 1000,
+  "target_sensitivity": 0.9,
+  "strict_patient_manifest": false,
+  "use_google_drive_cache": false,
+  "include_checkpoints_in_results_zip": false,
+  "run_secondary_prostate158_cv": true
+}

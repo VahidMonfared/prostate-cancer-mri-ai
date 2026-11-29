@@ -1,0 +1,11 @@
+branch,outer_fold,best_inner_auc,best_params,pipeline_path,pipeline_sha256
+dino,0,0.8161616161616161,"{""model__C"": 3.0}",/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_0.joblib,573da9e57ce53b35272fd12abafb65e1b7d0d5875ea9622ed38f8c1e238145a1
+dino,1,0.6938228438228439,"{""model__C"": 1.0}",/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_1.joblib,f0878e8cc4809a1ab432182c6b63f813e7f6aca7cf32d4f196b05c4ee39e6d17
+dino,2,0.7010582010582013,"{""model__C"": 0.1}",/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_2.joblib,b322d47a04639ad3d0867176db85fd4edc65f93b0ce54afa69ac40b03129b03a
+dino,3,0.7279780404780406,"{""model__C"": 1.0}",/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_3.joblib,6c06fdfe714b46095edb7733f779b4f45ece2f9a22a21cb3720de03fdd62368b
+dino,4,0.8271825396825396,"{""model__C"": 0.03}",/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_4.joblib,c09b8db7edd35e7c3ee174891740f3ceddf081183c087e2c577b3304f80eca8a
+texture,0,0.7434343434343434,"{""model__C"": 1.0, ""model__gamma"": ""scale""}",/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_0.joblib,8dc1904e8c7b2e246c3274c02bf4051ccbf165ecfb8a96b398c57423c019b48f
+texture,1,0.6605931105931105,"{""model__C"": 0.1, ""model__gamma"": 0.01}",/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_1.joblib,767ea31be74f0823a110a855014de0c05ae231cd535dd7cf3e9be5eaffa74ebc
+texture,2,0.7723544973544975,"{""model__C"": 3.0, ""model__gamma"": ""scale""}",/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_2.joblib,cd9a463c420d91ac8e3e24f91f32f631d230d4880871764ede89f9791191c75b
+texture,3,0.7561026936026937,"{""model__C"": 3.0, ""model__gamma"": ""scale""}",/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_3.joblib,e86afc1ddb6524256dae0c40207af1bcb53a2e437c45ca53fe5db4b5435f1c95
+texture,4,0.8346320346320346,"{""model__C"": 3.0, ""model__gamma"": ""scale""}",/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_4.joblib,e5bfd583a736ed69de1ba0d0f1861b131d883011f73f2a61394b0d7685c4d6b4

@@ -1,0 +1,11 @@
+{
+  "zero_shot_external_auc": 0.7276785714285714,
+  "zero_shot_auc_at_least_0_70": true,
+  "zero_shot_auc_at_least_0_80": false,
+  "zero_shot_accuracy_numerically_above_reader_mean_0_827": false,
+  "zero_shot_sensitivity_numerically_above_reader_mean_0_675": true,
+  "formal_ai_superiority_over_radiologists_established": false,
+  "reason_no_formal_reader_superiority": "AI and readers were not evaluated on the same paired cases",
+  "target_domain_cv_auc": 0.5964635854341737,
+  "target_domain_cv_is_external_validation": false
+}

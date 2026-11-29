@@ -1,0 +1,11 @@
+claim,status,evidence,required_action
+PI-CAI label-free self-supervised warm-up,Supported,SimSiam warm-up dataset ignores PI-CAI labels,Retain SSL audit and checkpoint hash
+PI-CAI supervised T2W transfer,Supported,case_ISUP >= 1 versus case_ISUP = 0,Report endpoint explicitly
+Patient-level internal cross-validation,Not supported,duplicate_family_only,Supply complete patient_manifest.csv before claiming patient-level independence
+Exact/perceptual duplicate leakage prevented,Supported,Duplicate families are grouped before folds,Retain dedup manifest
+Metadata shortcut eliminated,Not established,Metadata-only OOF AUC=0.870,Report negative control and source-stratified limitations
+Prostate158 used in zero-shot training/tuning,No,FINAL_LOCK.json predates access; predictions saved before labels,Retain access audit
+Prostate158 is confirmatory independent across entire project,No,Earlier V1-V6.1 results were inspected,Call V7 zero-shot result exploratory
+Secondary Prostate158 CV is external validation,No,Target labels train classifiers inside target folds,Label as target-domain CV
+AI outperformed radiologists,Not established,Reader and AI cases are non-overlapping,Use descriptive wording only
+V7 outperformed published multimodal methods,Evaluate descriptively only,"Modalities, cohorts and tasks differ",Do not make a formal cross-study superiority claim

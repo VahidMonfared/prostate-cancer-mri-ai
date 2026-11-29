@@ -1,0 +1,9 @@
+{
+  "uploaded_files": 162,
+  "canonical_families": 85,
+  "mixed_label_families_quarantined": 0,
+  "grouping_mode": "duplicate_family_only",
+  "patient_level_claim_supported": false,
+  "independent_groups": 85,
+  "outer_folds": 5
+}

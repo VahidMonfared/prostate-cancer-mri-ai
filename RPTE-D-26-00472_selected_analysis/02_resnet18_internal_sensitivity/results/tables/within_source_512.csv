@@ -1,0 +1,2 @@
+AUC,Acc,Sensitivity,Specificity,PPV,NPV,F1,Brier,TN,FP,FN,TP,AUC_95CI
+0.749,0.739,0.8,0.625,0.8,0.625,0.8,0.217,15,9,9,36,"[0.614, 0.871]"
