@@ -1,0 +1,2 @@
+backbone,checkpoint,checkpoint_sha256,labels_used,epochs
+convnext_tiny,/content/prostate_t2_v7/cache/models/v7_picai_label_free_simsiam_7b9f8023b97d.pt,0cb5934ec1922c6e482e7698101b621c0a473525e190a640861bef46b6280cd8,False,2

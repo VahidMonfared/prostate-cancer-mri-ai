@@ -1,0 +1,21 @@
+== verify_reported_numbers.py
+Institutional: n_groups=85 (cancer 50, non-cancer 35)
+  OOF ROC-AUC=0.811  AP=0.883
+  branch deep_convnext: AUC=0.713
+  branch deep_swin: AUC=0.735
+  branch dino_self_supervised: AUC=0.748
+  branch texture_radiomics: AUC=0.713
+  branch metadata_probability: AUC=0.870
+  thresholds in FINAL_LOCK.json: {'locked_youden_threshold': 0.588510861432758, 'locked_high_sensitivity_threshold': 0.47762871981762495}
+Prostate158: n=158 (positive 102, negative 56)
+  ROC-AUC=0.728  AP=0.803
+  locked Youden prediction column: {'TP': 81, 'FN': 21, 'TN': 32, 'FP': 24, 'sens': 0.794, 'spec': 0.571, 'acc': 0.715}
+  locked high-sensitivity column: {'TP': 101, 'FN': 1, 'TN': 10, 'FP': 46, 'sens': 0.99, 'spec': 0.179, 'acc': 0.703}
+
+== reader_denominator_check.py
+positives=8, negatives=14, total=22
+  R1: TP=4 FN=4 TN=14 FP=0
+  R2: TP=5 FN=3 TN=14 FP=0
+  R3: TP=4 FN=4 TN=13 FP=1
+  R4: TP=8 FN=0 TN=9 FP=5
+  R5: TP=6 FN=2 TN=14 FP=0

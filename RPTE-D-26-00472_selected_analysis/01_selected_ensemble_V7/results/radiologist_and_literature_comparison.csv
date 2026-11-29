@@ -1,0 +1,7 @@
+comparator,cohort,input,roc_auc,average_precision,accuracy,sensitivity,specificity,comparison_status,source
+V7 cross-fitted ConvNeXt/Swin/DINOv2/texture ensemble,Prostate158 exploratory zero-shot external,T2W only,0.7276785714285714,0.8034746760510522,0.7151898734177216,0.7941176470588235,0.5714285714285714,current locked V7; exploratory because prior versions inspected Prostate158,current V7 run
+V7 secondary target-domain nested classifier,Prostate158 5-fold target-domain CV,T2W only; target labels within training folds,0.5964635854341737,0.7668395216242734,0.6645569620253164,0.9901960784313726,0.07142857142857142,not external validation; must not replace zero-shot result,current V7 secondary analysis
+V6.1 ConvNeXt-Tiny,Prostate158 exploratory external,T2W only,0.6504726891,0.7744646866,0.6202531646,0.5784313725,0.6964285714,historical project result,audited V6.1 result ZIP
+Li et al. CSwin-UNet,Prostate158,bpMRI including diffusion information,0.79,0.45,,,,descriptive only; different modalities and lesion-detection task,https://pubmed.ncbi.nlm.nih.gov/39589390/
+Yamagishi et al. best Swin-S,Prostate158 external subset,T2W + DWI + ADC; target-cohort few-shot training/validation,0.802,0.88,,,,descriptive only; multimodal and target-aware protocol,https://doi.org/10.1007/s10278-025-01581-9
+Uploaded five-reader mean,reader study: 22 evaluable cases from displayed counts; manuscript says 33,radiologist interpretation,,,0.827,0.675,0.914,"descriptive, non-overlapping cases; no paired superiority claim",uploaded manuscript Tables 6-7

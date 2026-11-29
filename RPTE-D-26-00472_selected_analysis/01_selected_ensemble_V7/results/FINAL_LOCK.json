@@ -1,0 +1,143 @@
+{
+  "version": "V7",
+  "complete_run": true,
+  "publication_ready_run": false,
+  "model": "V7 cross-fitted ConvNeXt/Swin/DINOv2/texture ensemble",
+  "method": "label-free PI-CAI warm-up + supervised PI-CAI 2.5D ConvNeXt/Swin MIL transfer + frozen DINOv2 + mask-free texture/radiomics + cross-fitted robust stacking",
+  "picai_label_definition": "case_ISUP >= 1 versus case_ISUP = 0",
+  "picai_checkpoint_sha256": {
+    "convnext_tiny": "8872db87f4450eceba18f84f75c8213b81af71922d4a2d98fdb48a8909705662",
+    "swin_s": "c336482492f015ffbb6ac79ac2cfb67c58e3384d76cb7f24a652645f10276795"
+  },
+  "institutional_deep_model_sha256": {
+    "convnext_tiny": {
+      "v7_convnext_tiny_10a65ef9666c_outer_fold_0.pt": "ce893c30c2423f5b6f6245e69c46e7c21bcda1deb0f888c79adf56c5c289867a",
+      "v7_convnext_tiny_10a65ef9666c_outer_fold_1.pt": "1523e93486d7fc4b337d9580c159294f87980c0fc60ef579d733b9da4348e9c4",
+      "v7_convnext_tiny_10a65ef9666c_outer_fold_2.pt": "3573f49d0623dcf1e4bdde6c3b1698ea0d4ded840a5df51b9c4f3b052123bc98",
+      "v7_convnext_tiny_10a65ef9666c_outer_fold_3.pt": "41a9d8d41a1c3bc94fed54ebf4955f71305d39196c57c897f39f526e8c0aea17",
+      "v7_convnext_tiny_10a65ef9666c_outer_fold_4.pt": "b6fcc1cd07e6405e8b2a89f83af57612458fd6758773ba9a5f6565b718e23bbe"
+    },
+    "swin_s": {
+      "v7_swin_s_b8a5d401aa1e_outer_fold_0.pt": "1cc821e189bc3883b8181e8f9562c22cc7c5a87bb5d45bbe1ab8ec0be50b3856",
+      "v7_swin_s_b8a5d401aa1e_outer_fold_1.pt": "153f30b170c1cf12a50ffdad0a8bff6feccef9011eccf3f5c0b2acce5015798e",
+      "v7_swin_s_b8a5d401aa1e_outer_fold_2.pt": "c160dedf7bf021a3216224de2837fdb03a43d8ec3a50f39bf062d96b67054ba5",
+      "v7_swin_s_b8a5d401aa1e_outer_fold_3.pt": "2f0fe9011712a8e4c3ce604959f0249277fb440b4251a9f59743fd96da4595f5",
+      "v7_swin_s_b8a5d401aa1e_outer_fold_4.pt": "1346891f4b7d029a40f00d03a1be6d1af26e622354e21fbc3dc41b6e4d0e7d76"
+    }
+  },
+  "institutional_classical_pipeline_sha256": {
+    "/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_0.joblib": "573da9e57ce53b35272fd12abafb65e1b7d0d5875ea9622ed38f8c1e238145a1",
+    "/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_1.joblib": "f0878e8cc4809a1ab432182c6b63f813e7f6aca7cf32d4f196b05c4ee39e6d17",
+    "/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_2.joblib": "b322d47a04639ad3d0867176db85fd4edc65f93b0ce54afa69ac40b03129b03a",
+    "/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_3.joblib": "6c06fdfe714b46095edb7733f779b4f45ece2f9a22a21cb3720de03fdd62368b",
+    "/content/prostate_t2_v7/cache/models/v7_dino_outer_fold_4.joblib": "c09b8db7edd35e7c3ee174891740f3ceddf081183c087e2c577b3304f80eca8a",
+    "/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_0.joblib": "8dc1904e8c7b2e246c3274c02bf4051ccbf165ecfb8a96b398c57423c019b48f",
+    "/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_1.joblib": "767ea31be74f0823a110a855014de0c05ae231cd535dd7cf3e9be5eaffa74ebc",
+    "/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_2.joblib": "cd9a463c420d91ac8e3e24f91f32f631d230d4880871764ede89f9791191c75b",
+    "/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_3.joblib": "e86afc1ddb6524256dae0c40207af1bcb53a2e437c45ca53fe5db4b5435f1c95",
+    "/content/prostate_t2_v7/cache/models/v7_texture_outer_fold_4.joblib": "e5bfd583a736ed69de1ba0d0f1861b131d883011f73f2a61394b0d7685c4d6b4"
+  },
+  "institutional_fold_manifest_sha256": "9cf2a84b6fb42923709da71dd20419aadf37164267f92fda23a2c25f30f9d645",
+  "picai_manifest_sha256": "65c71af7f7547929f31b0935d1493e698a2793bfeccdce3c571d26209ecbb54e",
+  "stack_spec": {
+    "columns": [
+      "deep_convnext",
+      "deep_swin",
+      "dino_self_supervised",
+      "texture_radiomics"
+    ],
+    "weights": [
+      0.0,
+      0.4,
+      0.3,
+      0.3
+    ],
+    "logit_mean": [
+      0.22459978285735085,
+      -0.17778860835652605,
+      0.4080491999770719,
+      0.46609821060995077
+    ],
+    "logit_std": [
+      1.2368905233605811,
+      1.4282768632825662,
+      1.6272540649899185,
+      0.8298397397962738
+    ],
+    "objective": 0.8319824336381251
+  },
+  "calibration": {
+    "coef": [
+      0.8098880147272538
+    ],
+    "intercept": [
+      0.3945658548524419
+    ],
+    "input": "logit(cross-fitted ensemble probability)"
+  },
+  "locked_youden_threshold": 0.588510861432758,
+  "locked_high_sensitivity_threshold": 0.47762871981762495,
+  "metadata_only_oof_auc": 0.8697142857142857,
+  "patient_level_internal_claim_supported": false,
+  "external_data_accessed_before_lock": false,
+  "prostate158_used_for_zero_shot_training_or_adaptation": false,
+  "prostate158_label_access_before_zero_shot_prediction": false,
+  "prostate158_historically_inspected_in_prior_versions": true,
+  "seed": 20260809,
+  "config": {
+    "quick_smoke_test": false,
+    "seed": 20260809,
+    "model_name": "V7 cross-fitted ConvNeXt/Swin/DINOv2/texture ensemble",
+    "deep_backbones": [
+      [
+        "ConvNeXt-Tiny-MixStyle",
+        "convnext_tiny"
+      ],
+      [
+        "Swin-S",
+        "swin_s"
+      ]
+    ],
+    "image_size": 224,
+    "cached_volume_slices": 20,
+    "bag_slices": 12,
+    "target_spacing_xyz": [
+      0.5,
+      0.5,
+      3.0
+    ],
+    "picai_endpoint": "any_pc_case_ISUP_ge_1",
+    "picai_val_fraction": 0.15,
+    "picai_min_cases": 200,
+    "picai_max_cases": 0,
+    "ssl_warmup_epochs": 2,
+    "ssl_batch_size": 24,
+    "picai_epochs": 10,
+    "picai_patience": 3,
+    "picai_batch_size": 2,
+    "picai_lr_encoder": 3e-05,
+    "picai_lr_head": 0.0002,
+    "weight_decay": 0.0001,
+    "outer_folds": 5,
+    "institutional_epochs": 8,
+    "institutional_batch_size": 16,
+    "institutional_samples_per_epoch": 256,
+    "institutional_lr_encoder": 8e-06,
+    "institutional_lr_head": 8e-05,
+    "group_top_fraction": 0.25,
+    "eval_scales": [
+      0.76,
+      0.88,
+      1.0
+    ],
+    "tta_flip": true,
+    "stack_grid_step": 0.1,
+    "bootstrap_replicates": 1000,
+    "target_sensitivity": 0.9,
+    "strict_patient_manifest": false,
+    "use_google_drive_cache": false,
+    "include_checkpoints_in_results_zip": false,
+    "run_secondary_prostate158_cv": true
+  },
+  "created_unix_time": 1786305441.5451396
+}

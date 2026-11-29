@@ -1,0 +1,6 @@
+{
+  "Sensitivity": 0.675,
+  "Specificity": 0.914,
+  "Accuracy": 0.827,
+  "Fleiss_kappa": 0.524
+}

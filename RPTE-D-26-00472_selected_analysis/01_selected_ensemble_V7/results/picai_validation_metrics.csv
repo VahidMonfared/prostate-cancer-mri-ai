@@ -1,0 +1,3 @@
+model,backbone,cohort,endpoint,n,roc_auc,average_precision,checkpoint_sha256
+ConvNeXt-Tiny-MixStyle,convnext_tiny,PI-CAI validation,case_ISUP >= 1 versus case_ISUP = 0,158,0.756547619047619,0.6987068254726005,8872db87f4450eceba18f84f75c8213b81af71922d4a2d98fdb48a8909705662
+Swin-S,swin_s,PI-CAI validation,case_ISUP >= 1 versus case_ISUP = 0,158,0.7737244897959185,0.7151783807621299,c336482492f015ffbb6ac79ac2cfb67c58e3384d76cb7f24a652645f10276795

@@ -1,0 +1,7 @@
+version,internal_set_n,internal_oof_auc,external_prostate158_n,external_auc,external_auc_ci_low,external_auc_ci_high,selection_note
+V6,85,0.838286,158,0.695203,0.599138,0.776628,Same 85-group dataset; stronger internal but weaker external
+V7_best,85,0.810857,158,0.727679,0.635263,0.805279,Selected primary external model
+V8,85,0.777143,158,0.677258,0.585604,0.766262,Lower than V7
+V8.2,69,0.721296,158,0.701243,0.603501,0.787255,Different 69-group internal set
+V8.3,69,0.650926,158,0.622024,0.523959,0.719307,Use explainability artifacts only with explicit model label
+Latest_internal_ResNet18,69,0.836111,,,,,Separate internal-only exploratory analysis; no external endpoint

@@ -1,0 +1,9 @@
+{
+  "coef": [
+    0.8098880147272538
+  ],
+  "intercept": [
+    0.3945658548524419
+  ],
+  "input": "logit(cross-fitted ensemble probability)"
+}

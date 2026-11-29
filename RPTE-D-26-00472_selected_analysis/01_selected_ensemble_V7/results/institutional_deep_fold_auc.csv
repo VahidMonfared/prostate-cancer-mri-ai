@@ -1,0 +1,11 @@
+model,backbone,outer_fold,groups,roc_auc
+ConvNeXt-Tiny-MixStyle,convnext_tiny,0,17,0.787878787878788
+ConvNeXt-Tiny-MixStyle,convnext_tiny,1,17,0.6571428571428571
+ConvNeXt-Tiny-MixStyle,convnext_tiny,2,17,0.7999999999999999
+ConvNeXt-Tiny-MixStyle,convnext_tiny,3,17,0.75
+ConvNeXt-Tiny-MixStyle,convnext_tiny,4,17,0.7857142857142857
+Swin-S,swin_s,0,17,0.803030303030303
+Swin-S,swin_s,1,17,0.7857142857142857
+Swin-S,swin_s,2,17,0.8142857142857143
+Swin-S,swin_s,3,17,0.75
+Swin-S,swin_s,4,17,0.6

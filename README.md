@@ -1,11 +1,39 @@
-Abstract:
-Prostate cancer is a leading cause of death in men, yet interpreting T2-weighted prostate MRI remains challenging due to subtle, heterogeneous lesions. We developed an interpretable framework for automatic cancer detection using only 162 T2-weighted images (102 cancer, 60 normal), addressing small dataset challenges through transfer learning and data augmentation.
-Furthermore, we conducted the first comprehensive comparison of Vision Transformers (ViT, Swin), CNNs (ResNet18), and classical methods (Logistic Regression, SVM, HOG+SVM) on prostate MRI. Transfer-learned ResNet18 achieved the best performance (90.9% accuracy, 95.2% sensitivity, AUC 0.905) with only 11M parameters, while Vision Transformers underperformed (81–82% accuracy, 80M+ parameters). Classical HOG+SVM matched ResNet18's accuracy (AUC 0.917), proving handcrafted features can compete with deep neural networks on small datasets.
-Unlike state-of-the-art models requiring a vast number of multi-parametric MRI images, our lightweight approach delivers competitive results using only T2-weighted sequences with minimal computational resources.
-In a reader study on 22 clinical cases, five expert radiologists achieved mean sensitivity of 67.5% with moderate inter-reader agreement (Fleiss' kappa = 0.524, p < 0.001), compared to the AI model's 95.2%, demonstrating that radiologists miss approximately 1 in 3 cancers, where the AI misses fewer than 1 in 20. These findings suggest that AI could serve as an initial screening step to help reduce missed cancers and provide more consistent results, given the variability observed between radiologists.
+# Prostate MRI AI
 
-Conclusions:
-Among all evaluated models, transfer-learned ResNet18 and the classical HOG+SVM pipeline achieved the highest overall performance on the primary dataset, with 90.9% accuracy, 95.2% sensitivity, and an AUC of 0.905. At the default classification threshold, ResNet18 produced only one false negative out of 21 cancer cases. Grad-CAM visualizations confirmed that high-confidence predictions were predominantly driven by activation within the prostate and pelvic region, supporting anatomically plausible decision-making.
-Synthetic data augmentation did not improve generalization performance, suggesting that distributional fidelity to authentic MRI characteristics is more critical than increasing training set volume in small-cohort settings. In comparison with state-of-the-art methods that typically require over 1,000 multi-parametric MRI cases and architectures exceeding 80 million parameters, ResNet18 achieved competitive results with 11 million parameters and 162 T2-weighted images, enabling deployment on standard hardware without dedicated GPU infrastructure.
-A reader study involving five board-certified radiologists demonstrated moderate inter-reader agreement (Fleiss' kappa = 0.524, p < 0.001) and a mean sensitivity of 67.5%, compared with the AI model's sensitivity of 95.2%. This difference indicates that subjective MRI interpretation is associated with substantial diagnostic variability, whereas the AI model provides consistent and reproducible predictions. These findings support the potential utility of a sequential triage workflow in which the AI serves as a high-sensitivity initial screening tool, followed by radiologist review of flagged cases to optimize specificity and reduce unnecessary invasive procedures.
-External validation on the Prostate158 dataset [14] revealed performance degradation consistent with domain shift (AUC approximately 0.49). Additionally, the AI and radiologist evaluations were conducted on non-overlapping case sets, precluding paired statistical comparison. Future work should prioritize multi-center training with harmonized preprocessing protocols, concurrent evaluation of AI and radiologists on identical case sets to enable formal statistical testing, and prospective clinical trials to validate the proposed triage workflow in routine practice.
+Research code for T2-weighted prostate MRI classification and external evaluation.
+
+**Research use only.** Clinical utility has not been established.
+
+## Radiological Physics and Technology manuscript (RPTE-D-26-00472)
+
+The code, non-image result exports and verification scripts of the analysis reported in the manuscript "Cross-domain evaluation of T2-weighted MRI-only prostate cancer classification under data scarcity" are in [`RPTE-D-26-00472_selected_analysis/`](./RPTE-D-26-00472_selected_analysis/). Start with its [README](./RPTE-D-26-00472_selected_analysis/README.md), which explains:
+
+- where each reported number comes from (internal out-of-fold ROC-AUC 0.811 on 85 image families; Prostate158 ROC-AUC 0.728 on 158 examinations);
+- how the pipeline was developed over many runs, and how the final prediction averages several branches (ensemble);
+- how to recompute the reported values without a GPU;
+- the limitations of the analysis.
+
+## Earlier versions in this repository
+
+All other files in the repository root belong to earlier versions of the project. Their cohorts, models and results are **not** the analysis reported in RPTE-D-26-00472 and should not be compared with it or combined with it.
+
+| File | Content |
+|---|---|
+| `final_resnet18.py`, `final_swin_model.py`, `final_transformer_vit.py` | Earlier ResNet18, Swin and ViT experiments |
+| `svm_lr_external_resting_results.py` | Earlier classical-model and external-evaluation code |
+| `stable_diff_genai_images_prostate.py` | Earlier synthetic-image experiment |
+| `ProstateAgent_Recovered_Colab_Code.zip` | Later ProstateAgent workflows; see the README inside the archive |
+| `T2_prostate_code_repository_notebooks.zip` | Additional archived notebooks |
+| `README(20260920-175629).md` | Earlier README describing these files |
+
+The earlier study is available on arXiv: https://arxiv.org/abs/2603.18460. Related demonstration: https://huggingface.co/spaces/VahidMonfared/ProstateCancerAgent.
+
+## Data availability
+
+Public datasets: PI-CAI (https://pi-cai.grand-challenge.org/) and Prostate158 (https://doi.org/10.5281/zenodo.6481141, https://doi.org/10.5281/zenodo.6592345). They must be obtained under their own access conditions.
+
+Requests for the institutional T2-weighted images are subject to institutional approval and data-use terms.
+
+## License
+
+No license has been assigned yet. Third-party models and datasets keep their own licenses and access conditions.
