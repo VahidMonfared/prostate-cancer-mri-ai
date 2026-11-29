@@ -1,0 +1,6 @@
+held_out_fold,weights,objective_on_training_oof
+0,"{""deep_convnext"": 0.0, ""deep_swin"": 0.3, ""dino_self_supervised"": 0.3, ""texture_radiomics"": 0.4}",0.8270892532854641
+1,"{""deep_convnext"": 0.0, ""deep_swin"": 0.3, ""dino_self_supervised"": 0.2, ""texture_radiomics"": 0.5}",0.8201002004070957
+2,"{""deep_convnext"": 0.0, ""deep_swin"": 0.4, ""dino_self_supervised"": 0.3, ""texture_radiomics"": 0.3}",0.8355817154879714
+3,"{""deep_convnext"": 0.0, ""deep_swin"": 0.4, ""dino_self_supervised"": 0.2, ""texture_radiomics"": 0.4}",0.8207483580996962
+4,"{""deep_convnext"": 0.0, ""deep_swin"": 0.4, ""dino_self_supervised"": 0.3, ""texture_radiomics"": 0.3}",0.8613705721700194

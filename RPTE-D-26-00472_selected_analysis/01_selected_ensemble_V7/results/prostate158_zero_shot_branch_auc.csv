@@ -1,0 +1,7 @@
+branch,cohort,n,roc_auc,average_precision
+deep_convnext,Prostate158 exploratory zero-shot external,158,0.7630427170868348,0.8329291487056253
+deep_swin,Prostate158 exploratory zero-shot external,158,0.7192752100840337,0.7825214165389864
+dino_self_supervised,Prostate158 exploratory zero-shot external,158,0.6713060224089635,0.7860694334303504
+texture_radiomics,Prostate158 exploratory zero-shot external,158,0.3803396358543417,0.5715718903572697
+raw_ensemble_probability,Prostate158 exploratory zero-shot external,158,0.7276785714285714,0.8034746760510522
+calibrated_probability,Prostate158 exploratory zero-shot external,158,0.7276785714285714,0.8034746760510522

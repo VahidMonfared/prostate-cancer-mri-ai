@@ -1,0 +1,8 @@
+item,value
+endpoint,case_ISUP >= 1 versus case_ISUP = 0
+cases,1105
+patients,1097
+positive,476
+negative,629
+train_cases,947
+validation_cases,158

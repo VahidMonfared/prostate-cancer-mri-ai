@@ -1,0 +1,6 @@
+outer_fold,train_n,validation_n,best_inner_auc,best_params
+0,126,32,0.6600823045267489,"{""model__C"": 0.1, ""model__gamma"": 0.01}"
+1,126,32,0.6720164609053499,"{""model__C"": 1.0, ""model__gamma"": 0.01}"
+2,126,32,0.7008419417149576,"{""model__C"": 1.0, ""model__gamma"": 0.01}"
+3,127,31,0.6440035273368606,"{""model__C"": 0.1, ""model__gamma"": ""scale""}"
+4,127,31,0.6754556143445032,"{""model__C"": 3.0, ""model__gamma"": 0.01}"
