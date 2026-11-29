@@ -89,4 +89,4 @@ These files were written during the run and are kept unchanged. Where they diffe
 
 PI-CAI: https://pi-cai.grand-challenge.org/. Prostate158: https://doi.org/10.5281/zenodo.6481141 (training) and https://doi.org/10.5281/zenodo.6592345 (test).
 
-No license has been assigned yet.
+The code is released under the MIT License (see `LICENSE` in the repository root). The license covers the code only. It does not cover the institutional images or any third-party dataset or model, which keep their own access conditions.
